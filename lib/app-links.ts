@@ -15,5 +15,6 @@ export const APP_WEB_URL = "https://app.visiondream.kr";
 
 export const IS_STORE_LIVE = PLAY_STORE_URL !== null;
 
-/** Android 설치 CTA가 가리킬 링크 — 스토어 우선, 미출시 시 APK */
-export const ANDROID_INSTALL_URL: string = PLAY_STORE_URL ?? APK_URL;
+/** Android 설치 CTA가 가리킬 링크 — 스토어 우선, 미출시 시 웹앱.
+ * 2026-12-25: EAS 내부 배포 APK 주소가 만료돼 404 → 만료 없는 웹앱으로 돌림(APK_URL은 기록용으로만 남김). */
+export const ANDROID_INSTALL_URL: string = PLAY_STORE_URL ?? APP_WEB_URL;

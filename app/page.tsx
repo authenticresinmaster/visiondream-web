@@ -303,7 +303,7 @@ export default async function Home() {
               🌐 웹에서 시작하기
             </a>
             <a href={ANDROID_INSTALL_URL} className="rounded-xl border border-navy/15 px-7 py-3.5 font-bold text-navy transition hover:bg-navy/5">
-              {IS_STORE_LIVE ? "▶ Google Play에서 다운로드" : "📱 앱 다운로드 (Android)"}
+              {IS_STORE_LIVE ? "▶ Google Play에서 다운로드" : "📱 앱 바로 시작하기 (웹)"}
             </a>
           </div>
           <p className="mt-4 text-xs text-navy/40">

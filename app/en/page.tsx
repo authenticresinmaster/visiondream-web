@@ -215,7 +215,7 @@ export default function Home() {
               🌐 Start on the web
             </a>
             <a href={ANDROID_INSTALL_URL} className="rounded-xl border border-navy/15 px-7 py-3.5 font-bold text-navy transition hover:bg-navy/5">
-              {IS_STORE_LIVE ? "▶ Get it on Google Play" : "📱 Download the app (Android)"}
+              {IS_STORE_LIVE ? "▶ Get it on Google Play" : "📱 Start the app (web)"}
             </a>
           </div>
           <p className="mt-4 text-xs text-navy/40">
