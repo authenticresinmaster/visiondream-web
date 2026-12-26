@@ -109,7 +109,7 @@ export async function sendEbookEmail({
           <a href="${KAKAO_URL}" style="display:inline-block;background:#FEE500;color:#1A2332;font-size:13px;font-weight:700;text-decoration:none;padding:10px 24px;border-radius:8px;">💬 카카오채널로 문의하기</a>
         </td></tr>
         <tr><td style="background:#F9FAFB;padding:24px 40px;text-align:center;border-top:1px solid #E5E7EB;margin-top:32px;">
-          <div style="font-size:11px;color:#9CA3AF;line-height:1.8;">본 메일은 비전드림 전자책 신청에 의해 자동 발송되었습니다.<br>(주)메타로 · 문의 ceo@seowoo.net<br>더 이상 메일 수신을 원치 않으시면 <a href="${unsubUrl}" style="color:#9CA3AF;text-decoration:underline;">수신거부</a> 하실 수 있습니다.<br>© 2026 서우. All rights reserved.</div>
+          <div style="font-size:11px;color:#9CA3AF;line-height:1.8;">본 메일은 비전드림 전자책 신청에 의해 자동 발송되었습니다.<br>(주)메타로 · 문의 ceo@phoenixcorp.kr<br>더 이상 메일 수신을 원치 않으시면 <a href="${unsubUrl}" style="color:#9CA3AF;text-decoration:underline;">수신거부</a> 하실 수 있습니다.<br>© 2026 (주)메타로. All rights reserved.</div>
         </td></tr>
       </table>
     </td></tr>
@@ -122,7 +122,7 @@ export async function sendEbookEmail({
     subject: `📚 [비전드림] ${who}님, 무료 전자책이 도착했습니다! — 왜 나는 안 되고, 저 사람은 되는가?`,
     html,
     headers: {
-      "List-Unsubscribe": `<${unsubUrl}>, <mailto:ceo@seowoo.net?subject=unsubscribe>`,
+      "List-Unsubscribe": `<${unsubUrl}>, <mailto:ceo@phoenixcorp.kr?subject=unsubscribe>`,
       "List-Unsubscribe-Post": "List-Unsubscribe=One-Click",
     },
   });
