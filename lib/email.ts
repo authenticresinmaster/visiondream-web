@@ -6,7 +6,7 @@ import "server-only";
 
 const EBOOK_LINK = process.env.EBOOK_LINK || "https://book.visiondream.kr";
 const LOGO_URL =
-  "https://visiondream.kr/logo-512.png";
+  "https://visiondream.kr/icon.png";
 const KAKAO_URL = "https://pf.kakao.com/_xkmeqX";
 const APP_BASE = process.env.NEXT_PUBLIC_APP_BASE || "https://app.visiondream.kr";
 
