@@ -24,7 +24,7 @@ const FAQ: { q: string; a: string }[] = [
   },
   {
     q: "What does Success(S) = Belief(B) × Thinking(T) × Action(A) mean?",
-    a: "It is Seowoo's law of success: Success(S) is the product of Belief(B), Thinking(T), and Action(A). Because it is multiplication rather than addition, if any one of them is 0, the whole becomes 0. Vision Dream connects Vision → Dream → Goal → Habit so that all three work together.",
+    a: "It is VisionDream's law of success: Success(S) is the product of Belief(B), Thinking(T), and Action(A). Because it is multiplication rather than addition, if any one of them is 0, the whole becomes 0. Vision Dream connects Vision → Dream → Goal → Habit so that all three work together.",
   },
   {
     q: "What are the Fear Buster and Dream Backcasting?",

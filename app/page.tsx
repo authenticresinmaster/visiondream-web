@@ -47,7 +47,7 @@ export default async function Home() {
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-3.5">
           <div className="flex shrink-0 items-center gap-2 whitespace-nowrap">
             <span className="text-xl">🌳</span>
-            <span className="text-lg font-extrabold text-navy">서우 비전드림</span>
+            <span className="text-lg font-extrabold text-navy">비전드림</span>
           </div>
           <nav className="hidden items-center gap-4 whitespace-nowrap text-sm font-semibold text-navy/70 xl:flex">
             <Link href="/features" className="hover:text-brand">기능</Link>
@@ -78,7 +78,7 @@ export default async function Home() {
       <section className="relative bg-gradient-to-b from-[#0e2746] to-[#105d9e] px-5 py-20 text-center text-white md:py-28">
         <div className="mx-auto max-w-3xl animate-fade-up">
           <div className="mb-5 inline-block rounded-full bg-amber px-4 py-1.5 text-sm font-extrabold text-navy">
-            서우 비전드림 · 성공 방정식 S = B × T × A
+            비전드림 · 성공 방정식 S = B × T × A
           </div>
           <h1 className="text-3xl font-black leading-tight md:text-5xl">
             비전을 심으면,<br />반드시 열매가 열립니다 🌱
@@ -194,7 +194,7 @@ export default async function Home() {
             <h2 className="mt-2 text-2xl font-black text-navy md:text-3xl">벼랑 끝에서 다시 일어선 실전 공식</h2>
             <p className="mt-4 text-base leading-relaxed text-navy/70">
               S=BTA는 책상 위 이론이 아닙니다. 배신과 빚, 은퇴 위기의 벼랑 끝에서 5년간 읽고 실천하며
-              재기해낸 <strong className="text-navy">서우 대표의 실전 성공 공식</strong>을, 누구나 매일
+              재기해낸 <strong className="text-navy">비전드림 대표의 실전 성공 공식</strong>을, 누구나 매일
               따라 할 수 있게 앱으로 만들었습니다.
             </p>
             <div className="mt-6 grid gap-4 sm:grid-cols-3">
@@ -396,7 +396,7 @@ export default async function Home() {
       <footer className="border-t border-black/5 bg-[#fafbfc] px-5 py-10">
         <div className="mx-auto flex max-w-5xl flex-col items-center justify-between gap-4 text-sm text-navy/50 md:flex-row">
           <div>
-            <div className="flex items-center gap-2 font-extrabold text-navy">🌳 서우 비전드림</div>
+            <div className="flex items-center gap-2 font-extrabold text-navy">🌳 비전드림</div>
             <p className="mt-1 text-xs">성공(S) = 믿음(B) × 생각(T) × 행동(A)</p>
           </div>
           <nav className="flex flex-wrap items-center justify-center gap-4">
@@ -414,7 +414,7 @@ export default async function Home() {
             <a href="https://app.visiondream.kr/terms" className="hover:text-brand">이용약관</a>
           </nav>
         </div>
-        <p className="mt-6 text-center text-xs text-navy/30">© 2026 서우 비전드림. All rights reserved.</p>
+        <p className="mt-6 text-center text-xs text-navy/30">© 2026 비전드림. All rights reserved.</p>
       </footer>
     </main>
   );

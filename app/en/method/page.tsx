@@ -5,7 +5,7 @@ export const metadata = pageMeta({
   lang: "en",
   path: "/method",
   title: "Success Formula — Success(S) = Belief(B) × Thinking(T) × Action(A)",
-  description: "Seowoo's Success Formula: Success(S) is the product of Belief(B) × Thinking(T) × Action(A). How the Vision Management process connects your future to today's action.",
+  description: "VisionDream's Success Formula: Success(S) is the product of Belief(B) × Thinking(T) × Action(A). How the Vision Management process connects your future to today's action.",
 });
 
 const BTA = [

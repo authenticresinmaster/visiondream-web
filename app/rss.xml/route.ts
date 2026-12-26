@@ -35,7 +35,7 @@ export function GET() {
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>서우 비전드림 블로그</title>
+    <title>비전드림 블로그</title>
     <link>${SITE}/blog</link>
     <atom:link href="${SITE}/rss.xml" rel="self" type="application/rss+xml" />
     <description>성공(S) = 믿음(B) × 생각(T) × 행동(A). 비전·목표·습관을 행동으로 잇는 인사이트.</description>

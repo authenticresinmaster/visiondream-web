@@ -218,7 +218,7 @@ Once the five columns exist on paper, the next problem is **keeping them alive u
 
 Anything unfinished **rolls over automatically** to the next day, and Sunday's **weekly review** summarizes your completion rate and next week's one thing — slicing "redraw every 90 days" into weekly bites. As practice accumulates, the **Success Tree** grows from seed to fruit so the road you've walked becomes visible. The app is the tool; you're the one walking.
 
-To this is added Seowoo's success law, [Success (S) = Belief (B) × Thinking (T) × Action (A)](/en/blog/success-formula-bta). It doesn't end at picturing the future (thinking); a dream becomes reality only when it carries on into daily habits (action).
+To this is added VisionDream's success law, [Success (S) = Belief (B) × Thinking (T) × Action (A)](/en/blog/success-formula-bta). It doesn't end at picturing the future (thinking); a dream becomes reality only when it carries on into daily habits (action).
 
 ---
 
@@ -481,7 +481,7 @@ export const ja: Post = {
 
 終わらなかったことは翌日へ**自動繰り越し**され、日曜の**週次レビュー**が達成率と翌週のワンシングを整理して、「90日ごとに描き直す」を週単位に小さく刻んでくれます。実践が積み上がると**成功の木**が種から実まで育ち、歩いてきた経路が目に見えます。道具はアプリ、主役はあなたです。
 
-ここにソウの成功法則[成功（S）= 信念（B）× 思考（T）× 行動（A）](/ja/blog/success-formula-bta)が結びつきます。未来を描くこと（思考）で終わらず、毎日の習慣（行動）へとつながったとき、はじめて夢が現実になります。
+ここにビジョンドリームの成功法則[成功（S）= 信念（B）× 思考（T）× 行動（A）](/ja/blog/success-formula-bta)が結びつきます。未来を描くこと（思考）で終わらず、毎日の習慣（行動）へとつながったとき、はじめて夢が現実になります。
 
 ---
 

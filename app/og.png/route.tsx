@@ -44,7 +44,7 @@ export function GET() {
           반드시 열매가 열립니다 🌱
         </div>
         <div style={{ fontSize: 34, opacity: 0.85, marginTop: 36, fontWeight: 700 }}>
-          서우 비전드림 · 비전관리 앱
+          비전드림 · 비전관리 앱
         </div>
       </div>
     ),

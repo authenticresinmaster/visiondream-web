@@ -28,7 +28,7 @@ const T: Record<
 > = {
   ko: {
     badge: "DOWNLOAD",
-    title: "서우 비전드림 설치 안내",
+    title: "비전드림 설치 안내",
     sub: "웹에서 즉시, Android 앱으로 매일. 데이터는 계정으로 어디서든 이어집니다.",
     webT: "🌐 웹에서 바로",
     webD: "설치 없이 브라우저에서 즉시 시작하세요. PC·태블릿·모바일 모두 지원합니다.",
@@ -62,7 +62,7 @@ const T: Record<
   },
   en: {
     badge: "DOWNLOAD",
-    title: "Get Seowoo Vision Dream",
+    title: "Get Vision Dream",
     sub: "Start instantly on the web, live with it daily on Android. Your data follows your account everywhere.",
     webT: "🌐 On the Web",
     webD: "Start right away in your browser — no install. Works on PC, tablet, and mobile.",
@@ -96,7 +96,7 @@ const T: Record<
   },
   ja: {
     badge: "DOWNLOAD",
-    title: "ソウ・ビジョンドリームを入手",
+    title: "ビジョンドリームを入手",
     sub: "ウェブですぐに、Androidアプリで毎日。データはアカウントでどこでも続きます。",
     webT: "🌐 ウェブで今すぐ",
     webD: "インストール不要でブラウザからすぐ開始。PC・タブレット・モバイル対応。",

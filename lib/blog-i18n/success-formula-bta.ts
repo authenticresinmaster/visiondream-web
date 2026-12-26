@@ -5,7 +5,7 @@ export const en: Post = {
   title:
     "Success Is Multiplication, Not Addition — Success(S) = Belief(B) × Thinking(T) × Action(A)",
   description:
-    "An introduction to Seowoo's Success Formula, Success(S) = Belief(B) × Thinking(T) × Action(A). Why a 'connected system' rather than willpower creates success, and how to link your vision to everyday action.",
+    "An introduction to VisionDream's Success Formula, Success(S) = Belief(B) × Thinking(T) × Action(A). Why a 'connected system' rather than willpower creates success, and how to link your vision to everyday action.",
   date: "2026-06-18",
   category: "Success Formula",
   readMinutes: 5,
@@ -17,7 +17,7 @@ export const en: Post = {
 
 ## Success(S) = Belief(B) × Thinking(T) × Action(A)
 
-Seowoo's Success Formula is simple.
+VisionDream's Success Formula is simple.
 
 > Success = Belief × Thinking × Action
 
@@ -48,7 +48,7 @@ export const ja: Post = {
   title:
     "成功は足し算ではなく掛け算です — 成功(S) = 信念(B) × 思考(T) × 行動(A)",
   description:
-    "ソウの成功法則、成功(S) = 信念(B) × 思考(T) × 行動(A)を紹介します。なぜ意志力ではなく「つながったシステム」が成功を生み出すのか、そしてビジョンを毎日の行動につなげる方法。",
+    "ビジョンドリームの成功法則、成功(S) = 信念(B) × 思考(T) × 行動(A)を紹介します。なぜ意志力ではなく「つながったシステム」が成功を生み出すのか、そしてビジョンを毎日の行動につなげる方法。",
   date: "2026-06-18",
   category: "成功法則",
   readMinutes: 5,
@@ -60,7 +60,7 @@ export const ja: Post = {
 
 ## 成功(S) = 信念(B) × 思考(T) × 行動(A)
 
-ソウの成功法則はシンプルです。
+ビジョンドリームの成功法則はシンプルです。
 
 > 成功(Success) = 信念(Belief) × 思考(Thinking) × 行動(Action)
 

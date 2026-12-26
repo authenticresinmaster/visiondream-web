@@ -14,14 +14,14 @@ const OG_IMAGE = {
   url: "/og.png",
   width: 1200,
   height: 630,
-  alt: "서우 비전드림 — 비전을 심으면, 반드시 열매가 열립니다",
+  alt: "비전드림 — 비전을 심으면, 반드시 열매가 열립니다",
 };
 
 const OG_LOCALE: Record<Lang, string> = { ko: "ko_KR", en: "en_US", ja: "ja_JP" };
 const BRAND: Record<Lang, string> = {
-  ko: "서우 비전드림",
-  en: "Seowoo Vision Dream",
-  ja: "ソウ・ビジョンドリーム",
+  ko: "비전드림",
+  en: "Vision Dream",
+  ja: "ビジョンドリーム",
 };
 
 function localeUrl(lang: Lang, path: string): string {

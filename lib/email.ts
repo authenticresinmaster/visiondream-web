@@ -6,12 +6,12 @@ import "server-only";
 
 const EBOOK_LINK = process.env.EBOOK_LINK || "https://book.visiondream.kr";
 const LOGO_URL =
-  "https://d2xsxph8kpxj0f.cloudfront.net/310519663298618787/4D8ARnv7D6bvYhfqoadjtG/seowoo-logo-white2_43ba7649.png";
+  "https://visiondream.kr/logo-512.png";
 const KAKAO_URL = "https://pf.kakao.com/_xkmeqX";
 const APP_BASE = process.env.NEXT_PUBLIC_APP_BASE || "https://app.visiondream.kr";
 
 const RESEND_API_KEY = process.env.RESEND_API_KEY;
-const RESEND_FROM = process.env.RESEND_FROM || "서우 비전드림 <noreply@visiondream.kr>";
+const RESEND_FROM = process.env.RESEND_FROM || "비전드림 <noreply@visiondream.kr>";
 const RESEND_REPLY_TO = process.env.RESEND_REPLY_TO;
 
 export async function sendEmail(opts: {
@@ -69,24 +69,24 @@ export async function sendEbookEmail({
   const html = `
 <!DOCTYPE html>
 <html lang="ko">
-<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>서우 전자책 안내</title></head>
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>비전드림 전자책 안내</title></head>
 <body style="margin:0;padding:0;background:#f0f4f8;font-family:'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;">
   <table width="100%" cellpadding="0" cellspacing="0" style="background:#f0f4f8;padding:40px 16px;">
     <tr><td align="center">
       <table width="600" cellpadding="0" cellspacing="0" style="max-width:600px;width:100%;background:#ffffff;border-radius:16px;overflow:hidden;box-shadow:0 8px 30px rgba(0,0,0,0.10);">
         <tr><td style="background:linear-gradient(135deg,#1A2332 0%,#105D9E 100%);padding:40px 40px 32px;text-align:center;">
-          <img src="${LOGO_URL}" alt="서우" style="height:56px;width:auto;margin-bottom:16px;" />
+          <img src="${LOGO_URL}" alt="비전드림" style="height:56px;width:auto;margin-bottom:16px;" />
           <div style="font-size:26px;font-weight:900;color:#F59E0B;letter-spacing:2px;margin-bottom:6px;">S = B × T × A</div>
           <div style="font-size:13px;color:#93C5FD;letter-spacing:1px;">성공 = 믿음 × 생각 × 행동</div>
         </td></tr>
         <tr><td style="padding:40px 40px 0;">
           <p style="font-size:20px;font-weight:800;color:#1A2332;margin:0 0 12px;">${who}님, 환영합니다! 🎉</p>
-          <p style="font-size:15px;color:#4B5563;line-height:1.9;margin:0 0 28px;">서우 비전드림 앱에 관심 가져주셔서 진심으로 감사합니다.<br>신청하신 <strong style="color:#105D9E;">무료 전자책</strong>을 아래 버튼을 통해 지금 바로 확인하실 수 있습니다.</p>
+          <p style="font-size:15px;color:#4B5563;line-height:1.9;margin:0 0 28px;">비전드림 앱에 관심 가져주셔서 진심으로 감사합니다.<br>신청하신 <strong style="color:#105D9E;">무료 전자책</strong>을 아래 버튼을 통해 지금 바로 확인하실 수 있습니다.</p>
         </td></tr>
         <tr><td style="padding:0 40px;">
           <div style="background:#EFF6FF;border-left:5px solid #105D9E;border-radius:10px;padding:22px 26px;margin-bottom:8px;">
             <div style="font-size:17px;font-weight:800;color:#1A2332;margin-bottom:10px;">📖 왜 나는 안 되고, 저 사람은 되는가?</div>
-            <div style="font-size:12px;font-weight:700;color:#105D9E;margin-bottom:10px;letter-spacing:0.5px;">부제: 성공 네비게이션 — 서우의 성공법칙 S=BTA와 비전관리 프로세스</div>
+            <div style="font-size:12px;font-weight:700;color:#105D9E;margin-bottom:10px;letter-spacing:0.5px;">부제: 성공 네비게이션 — 비전드림 성공법칙 S=BTA와 비전관리 프로세스</div>
             <ul style="margin:0;padding-left:18px;font-size:13px;color:#374151;line-height:2.0;">
               <li>성공법칙 S = B × T × A 완전 해설</li>
               <li>비전관리 프로세스 4단계 실천법</li>
@@ -109,7 +109,7 @@ export async function sendEbookEmail({
           <a href="${KAKAO_URL}" style="display:inline-block;background:#FEE500;color:#1A2332;font-size:13px;font-weight:700;text-decoration:none;padding:10px 24px;border-radius:8px;">💬 카카오채널로 문의하기</a>
         </td></tr>
         <tr><td style="background:#F9FAFB;padding:24px 40px;text-align:center;border-top:1px solid #E5E7EB;margin-top:32px;">
-          <div style="font-size:11px;color:#9CA3AF;line-height:1.8;">본 메일은 서우 비전드림 전자책 신청에 의해 자동 발송되었습니다.<br>서우(주) · 문의 ceo@seowoo.net<br>더 이상 메일 수신을 원치 않으시면 <a href="${unsubUrl}" style="color:#9CA3AF;text-decoration:underline;">수신거부</a> 하실 수 있습니다.<br>© 2026 서우. All rights reserved.</div>
+          <div style="font-size:11px;color:#9CA3AF;line-height:1.8;">본 메일은 비전드림 전자책 신청에 의해 자동 발송되었습니다.<br>(주)메타로 · 문의 ceo@seowoo.net<br>더 이상 메일 수신을 원치 않으시면 <a href="${unsubUrl}" style="color:#9CA3AF;text-decoration:underline;">수신거부</a> 하실 수 있습니다.<br>© 2026 서우. All rights reserved.</div>
         </td></tr>
       </table>
     </td></tr>
@@ -119,7 +119,7 @@ export async function sendEbookEmail({
 
   return sendEmail({
     to,
-    subject: `📚 [서우] ${who}님, 무료 전자책이 도착했습니다! — 왜 나는 안 되고, 저 사람은 되는가?`,
+    subject: `📚 [비전드림] ${who}님, 무료 전자책이 도착했습니다! — 왜 나는 안 되고, 저 사람은 되는가?`,
     html,
     headers: {
       "List-Unsubscribe": `<${unsubUrl}>, <mailto:ceo@seowoo.net?subject=unsubscribe>`,

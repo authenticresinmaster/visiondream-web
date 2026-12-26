@@ -1,6 +1,6 @@
 # 비전드림 홈페이지 (visiondream-web)
 
-서우 비전드림 마케팅 허브. Next.js 15 (App Router) + Tailwind 4, Vercel 배포.
+비전드림 마케팅 허브. Next.js 15 (App Router) + Tailwind 4, Vercel 배포.
 
 ## 로컬 실행
 ```bash

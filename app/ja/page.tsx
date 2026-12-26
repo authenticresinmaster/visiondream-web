@@ -15,7 +15,7 @@ export const metadata = pageMeta({
   path: "/",
   title: "ビジョンを植えれば、必ず実がなる",
   description:
-    "ソウ・ビジョンドリームはビジョン・夢・目標・習慣を一つにつなげます。成功(S) = 信念(B) × 思考(T) × 行動(A)。AIが未来から今日やることまで設計します。",
+    "ビジョンドリームはビジョン・夢・目標・習慣を一つにつなげます。成功(S) = 信念(B) × 思考(T) × 行動(A)。AIが未来から今日やることまで設計します。",
 });
 
 import { APP_WEB_URL as APP_URL, ANDROID_INSTALL_URL, IS_STORE_LIVE } from "@/lib/app-links";
@@ -49,7 +49,7 @@ export default function Home() {
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-3.5">
           <div className="flex shrink-0 items-center gap-2 whitespace-nowrap">
             <span className="text-xl">🌳</span>
-            <span className="text-lg font-extrabold text-navy">ソウ・ビジョンドリーム</span>
+            <span className="text-lg font-extrabold text-navy">ビジョンドリーム</span>
           </div>
           <nav className="hidden items-center gap-4 whitespace-nowrap text-sm font-semibold text-navy/70 xl:flex">
             <Link href="/ja/features" className="hover:text-brand">機能</Link>
@@ -285,7 +285,7 @@ export default function Home() {
       <footer className="border-t border-black/5 bg-[#fafbfc] px-5 py-10">
         <div className="mx-auto flex max-w-5xl flex-col items-center justify-between gap-4 text-sm text-navy/50 md:flex-row">
           <div>
-            <div className="flex items-center gap-2 font-extrabold text-navy">🌳 ソウ・ビジョンドリーム</div>
+            <div className="flex items-center gap-2 font-extrabold text-navy">🌳 ビジョンドリーム</div>
             <p className="mt-1 text-xs">成功(S) = 信念(B) × 思考(T) × 行動(A)</p>
           </div>
           <nav className="flex flex-wrap items-center justify-center gap-4">
@@ -301,7 +301,7 @@ export default function Home() {
             <a href="https://app.visiondream.kr/terms" className="hover:text-brand">利用規約</a>
           </nav>
         </div>
-        <p className="mt-6 text-center text-xs text-navy/30">© 2026 ソウ・ビジョンドリーム. All rights reserved.</p>
+        <p className="mt-6 text-center text-xs text-navy/30">© 2026 ビジョンドリーム. All rights reserved.</p>
       </footer>
     </main>
   );

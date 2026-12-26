@@ -48,8 +48,8 @@ export default async function BlogPostPage({
     description: post.description,
     datePublished: post.date,
     dateModified: post.updated ?? post.date,
-    author: { "@type": "Organization", name: "서우 비전드림" },
-    publisher: { "@type": "Organization", name: "서우 비전드림" },
+    author: { "@type": "Organization", name: "비전드림" },
+    publisher: { "@type": "Organization", name: "비전드림" },
     mainEntityOfPage: `${SITE}/blog/${post.slug}`,
     ...(post.cover ? { image: `${SITE}${post.cover}` } : {}),
   };

@@ -9,8 +9,8 @@ const SITE_URL = "https://visiondream.kr";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "서우 비전드림 — 비전을 심으면, 반드시 열매가 열립니다",
-    template: "%s | 서우 비전드림",
+    default: "비전드림 — 비전을 심으면, 반드시 열매가 열립니다",
+    template: "%s | 비전드림",
   },
   description:
     "성공법칙 성공(S) = 믿음(B) × 생각(T) × 행동(A). 비전·꿈·목표·습관을 하나로 연결하고, AI가 미래에서 오늘 할 일까지 설계해주는 비전관리 앱.",
@@ -19,21 +19,21 @@ export const metadata: Metadata = {
     type: "website",
     locale: "ko_KR",
     url: SITE_URL,
-    siteName: "서우 비전드림",
-    title: "서우 비전드림 — 비전을 심으면, 반드시 열매가 열립니다",
+    siteName: "비전드림",
+    title: "비전드림 — 비전을 심으면, 반드시 열매가 열립니다",
     description: "성공(S) = 믿음(B) × 생각(T) × 행동(A). 비전·꿈·목표·습관을 연결하는 비전관리 앱.",
     images: [
       {
         url: "/og.png",
         width: 1200,
         height: 630,
-        alt: "서우 비전드림 — 비전을 심으면, 반드시 열매가 열립니다",
+        alt: "비전드림 — 비전을 심으면, 반드시 열매가 열립니다",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "서우 비전드림",
+    title: "비전드림",
     description: "비전을 심으면, 반드시 열매가 열립니다 🌱",
     images: ["/og.png"],
   },

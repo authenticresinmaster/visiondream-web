@@ -54,7 +54,7 @@ One more important point: connect this one step to **your vision and goals**. Wh
 
 ## How to Use the AI Fear Buster
 
-When you enter something you're afraid of, Seowoo Vision Dream's **🦁 Fear Buster** has the AI (1) reframe the fear, (2) point out the root fear, (3) break it into small, manageable steps, and (4) suggest today's one step.
+When you enter something you're afraid of, Vision Dream's **🦁 Fear Buster** has the AI (1) reframe the fear, (2) point out the root fear, (3) break it into small, manageable steps, and (4) suggest today's one step.
 
 It doesn't end there. You can toggle and edit each generated step to add it as a **plan (to-do)** or turn it into a **habit**, and **link it to your related dreams and goals** so it reflects into your vision tree. In other words, fear deconstruction stays as a **real action plan**, not a one-time piece of advice.
 
@@ -129,7 +129,7 @@ export const ja: Post = {
 
 ## AI恐れ解体ツールの活用法
 
-ソウ・ビジョンドリームの**🦁 恐れ解体ツール**は、怖いことを入力すると、AIが（1）恐れを捉え直し、（2）根本的な恐れを指摘し、（3）対応可能な小さなステップに分解し、（4）今日の一歩を提案します。
+ビジョンドリームの**🦁 恐れ解体ツール**は、怖いことを入力すると、AIが（1）恐れを捉え直し、（2）根本的な恐れを指摘し、（3）対応可能な小さなステップに分解し、（4）今日の一歩を提案します。
 
 ここで終わりではありません。生成された各ステップは**計画（やること）**として入れるか**習慣**にするかを自分でトグルしながら編集でき、関連する自分の**夢・目標につなげて**ビジョンツリーに反映されます。つまり、恐れの解体が一度きりのアドバイスではなく、**実際の実行計画**として残ります。
 

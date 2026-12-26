@@ -4,7 +4,7 @@ export const en: Post = {
   slug: "beat-three-day-quitting",
   title: "Designing Habits That Beat the Three-Day Resolution — Systems, Not Willpower",
   description:
-    "A three-day resolution (작심삼일) isn't a willpower problem — it's a design problem. Four principles that make habits stick, plus how to use the Seowoo Vision Dream habit tracker.",
+    "A three-day resolution (작심삼일) isn't a willpower problem — it's a design problem. Four principles that make habits stick, plus how to use the Vision Dream habit tracker.",
   date: "2026-06-18",
   updated: "2026-08-16",
   category: "Habit",
@@ -44,7 +44,7 @@ export const ja: Post = {
   slug: "beat-three-day-quitting",
   title: "三日坊主に勝つ習慣設計 — 意志力ではなく仕組みで",
   description:
-    "三日坊主は意志の問題ではなく、設計の問題です。習慣を続けさせる4つの原理と、ソウ・ビジョンドリームの習慣トラッカー活用法。",
+    "三日坊主は意志の問題ではなく、設計の問題です。習慣を続けさせる4つの原理と、ビジョンドリームの習慣トラッカー活用法。",
   date: "2026-06-18",
   updated: "2026-08-16",
   category: "習慣",

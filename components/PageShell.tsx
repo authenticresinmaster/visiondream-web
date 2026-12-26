@@ -11,9 +11,9 @@ const DISCORD_URL = "https://discord.gg/gPbRp24Khn";
 export type Lang = "ko" | "en" | "ja";
 
 const BRAND: Record<Lang, string> = {
-  ko: "서우 비전드림",
-  en: "Seowoo Vision Dream",
-  ja: "ソウ・ビジョンドリーム",
+  ko: "비전드림",
+  en: "Vision Dream",
+  ja: "ビジョンドリーム",
 };
 
 const LANDING_URL = "https://landing.visiondream.kr";
@@ -39,7 +39,7 @@ const T: Record<
     start: "앱 시작하기", privacy: "개인정보처리방침", terms: "이용약관", community: "커뮤니티",
     download: "다운로드", stories: "사례",
     tagline: "성공(S) = 믿음(B) × 생각(T) × 행동(A)",
-    rights: "© 2026 서우 비전드림. All rights reserved.",
+    rights: "© 2026 비전드림. All rights reserved.",
   },
   en: {
     features: "Features", method: "Method", blog: "Blog", pricing: "Pricing",
@@ -47,7 +47,7 @@ const T: Record<
     start: "Open App", privacy: "Privacy", terms: "Terms", community: "Community",
     download: "Download", stories: "Stories",
     tagline: "Success(S) = Belief(B) × Thinking(T) × Action(A)",
-    rights: "© 2026 Seowoo Vision Dream. All rights reserved.",
+    rights: "© 2026 Vision Dream. All rights reserved.",
   },
   ja: {
     features: "機能", method: "成功法則", blog: "ブログ", pricing: "料金",
@@ -55,7 +55,7 @@ const T: Record<
     start: "アプリを開く", privacy: "プライバシー", terms: "利用規約", community: "コミュニティ",
     download: "ダウンロード", stories: "事例",
     tagline: "成功(S) = 信念(B) × 思考(T) × 行動(A)",
-    rights: "© 2026 ソウ・ビジョンドリーム. All rights reserved.",
+    rights: "© 2026 ビジョンドリーム. All rights reserved.",
   },
 };
 

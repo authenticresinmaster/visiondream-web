@@ -4,7 +4,7 @@ import { appLoginUrl } from "@/lib/auth/constants";
 
 export const metadata: Metadata = {
   title: "로그인",
-  description: "서우 비전드림 로그인",
+  description: "비전드림 로그인",
   robots: { index: false, follow: true },
 };
 
@@ -22,7 +22,7 @@ export default async function LoginPage({
       <div className="w-full max-w-sm rounded-2xl bg-white p-8 shadow-sm border border-[#105D9E]/10">
         <div className="text-center mb-8">
           <div className="text-3xl mb-2">🌱</div>
-          <h1 className="text-xl font-bold text-[#1A2332]">서우 비전드림</h1>
+          <h1 className="text-xl font-bold text-[#1A2332]">비전드림</h1>
           <p className="mt-1 text-sm text-[#6B7A8D]">비전을 심으면, 반드시 열매가 열립니다</p>
         </div>
 

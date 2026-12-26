@@ -4,7 +4,7 @@ import { pageMeta } from "@/lib/seo";
 export const metadata = pageMeta({
   path: "/method",
   title: "성공법칙 — 성공(S) = 믿음(B) × 생각(T) × 행동(A)",
-  description: "서우의 성공법칙: 성공(S)은 믿음(B) × 생각(T) × 행동(A)의 곱이다. 비전관리 프로세스로 미래를 오늘의 행동으로 연결하는 방법.",
+  description: "비전드림 성공법칙: 성공(S)은 믿음(B) × 생각(T) × 행동(A)의 곱이다. 비전관리 프로세스로 미래를 오늘의 행동으로 연결하는 방법.",
 });
 
 const BTA = [

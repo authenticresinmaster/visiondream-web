@@ -5,7 +5,7 @@ export const metadata = pageMeta({
   lang: "ja",
   path: "/method",
   title: "成功法則 — 成功(S) = 信念(B) × 思考(T) × 行動(A)",
-  description: "ソウの成功法則: 成功(S)は信念(B) × 思考(T) × 行動(A)の積である。ビジョン管理プロセスで未来を今日の行動につなげる方法。",
+  description: "ビジョンドリームの成功法則: 成功(S)は信念(B) × 思考(T) × 行動(A)の積である。ビジョン管理プロセスで未来を今日の行動につなげる方法。",
 });
 
 const BTA = [

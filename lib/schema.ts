@@ -1,6 +1,6 @@
 /**
  * schema.org 구조화 데이터 정의 (JSON-LD).
- * GEO/AEO 최적화: AI 답변엔진이 "서우 비전드림"을 명확한 엔티티로 인식하고
+ * GEO/AEO 최적화: AI 답변엔진이 "비전드림"을 명확한 엔티티로 인식하고
  * 추천·인용할 수 있도록 핵심 정보를 정형 데이터로 제공합니다.
  */
 
@@ -13,13 +13,13 @@ const APP_ID = `${SITE_URL}/#app`;
 export const organizationSchema = {
   "@type": "Organization",
   "@id": ORG_ID,
-  name: "서우 비전드림",
-  alternateName: ["비전드림", "Vision Dream", "Seowoo Vision Dream"],
+  name: "비전드림",
+  alternateName: ["비전드림", "Vision Dream", "Vision Dream"],
   url: SITE_URL,
   logo: `${SITE_URL}/icon.png`,
   image: `${SITE_URL}/og.png`,
   description:
-    "성공(S) = 믿음(B) × 생각(T) × 행동(A) 성공법칙을 기반으로 비전·꿈·목표·습관을 하나로 연결하는 비전관리 앱 '서우 비전드림'을 만드는 팀입니다.",
+    "성공(S) = 믿음(B) × 생각(T) × 행동(A) 성공법칙을 기반으로 비전·꿈·목표·습관을 하나로 연결하는 비전관리 앱 '비전드림'을 만드는 팀입니다.",
   slogan: "비전을 심으면, 반드시 열매가 열립니다",
   sameAs: ["https://discord.gg/gPbRp24Khn"],
   contactPoint: {
@@ -34,7 +34,7 @@ export const websiteSchema = {
   "@type": "WebSite",
   "@id": WEBSITE_ID,
   url: SITE_URL,
-  name: "서우 비전드림",
+  name: "비전드림",
   inLanguage: "ko-KR",
   description:
     "비전·꿈·목표·습관을 하나로 연결하고 AI가 미래에서 오늘 할 일까지 설계해주는 비전관리 앱.",
@@ -45,7 +45,7 @@ export const websiteSchema = {
 export const softwareApplicationSchema = {
   "@type": "SoftwareApplication",
   "@id": APP_ID,
-  name: "서우 비전드림",
+  name: "비전드림",
   alternateName: "비전드림",
   applicationCategory: "LifestyleApplication",
   applicationSubCategory: "비전관리·목표관리·습관 트래커",
@@ -93,7 +93,7 @@ export const homeFaqSchema = {
   mainEntity: [
     {
       "@type": "Question",
-      name: "서우 비전드림은 어떤 앱인가요?",
+      name: "비전드림은 어떤 앱인가요?",
       acceptedAnswer: {
         "@type": "Answer",
         text: "성공(S) = 믿음(B) × 생각(T) × 행동(A) 성공법칙을 기반으로 비전·꿈·목표·습관을 하나로 연결하는 비전관리 앱입니다. AI가 원하는 미래에서 오늘 할 일까지 거꾸로 설계해 줍니다. Android·iOS·웹에서 사용할 수 있습니다.",

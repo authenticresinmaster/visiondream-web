@@ -6,7 +6,7 @@ export const metadata = pageMeta({
   lang: "ja",
   title: "ダウンロード",
   description:
-    "ソウ・ビジョンドリームを入手 — ウェブですぐ始めるか、Androidアプリをインストール。ビジョンボード・夢の地図曼荼羅・プランナー・習慣トラッカー・AIコーチを無料で。",
+    "ビジョンドリームを入手 — ウェブですぐ始めるか、Androidアプリをインストール。ビジョンボード・夢の地図曼荼羅・プランナー・習慣トラッカー・AIコーチを無料で。",
 });
 
 export default function DownloadPage() {
