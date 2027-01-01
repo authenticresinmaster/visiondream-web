@@ -27,12 +27,7 @@ export default async function LoginPage({
         </div>
 
         <div className="space-y-3">
-          <a
-            href={appLoginUrl("kakao", redirect)}
-            className="flex w-full items-center justify-center gap-2 rounded-xl bg-[#FEE500] px-4 py-3 font-medium text-[#191600] transition-opacity hover:opacity-90"
-          >
-            카카오로 시작하기
-          </a>
+          {/* 카카오 로그인은 2027-01-02 대표 결정으로 숨김 */}
           <a
             href={appLoginUrl("google", redirect)}
             className="flex w-full items-center justify-center gap-2 rounded-xl border border-[#DADCE0] bg-white px-4 py-3 font-medium text-[#1A2332] transition-colors hover:bg-gray-50"
