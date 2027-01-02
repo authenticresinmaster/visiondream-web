@@ -42,6 +42,10 @@ export default async function Home() {
   return (
     <main className="overflow-x-hidden">
       <JsonLd data={[softwareApplicationSchema, homeFaqSchema, ...videosJsonLd("ko")]} />
+      {/* 테스터 모집 띠 (정식 출시 전까지) */}
+      <Link href="/tester" className="block bg-[#FFD66B] px-4 py-2 text-center text-sm font-bold text-[#0e2746] hover:brightness-105">
+        📱 안드로이드 앱 테스터 모집 중 — 2주 설치하면 프리미엄 1년 무료 →
+      </Link>
       {/* 헤더 */}
       <header className="sticky top-0 z-50 border-b border-black/5 bg-white/80 backdrop-blur">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-3.5">
