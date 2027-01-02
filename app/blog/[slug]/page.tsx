@@ -119,6 +119,13 @@ export default async function BlogPostPage({
             <ReactMarkdown remarkPlugins={[remarkGfm]}>{post.body}</ReactMarkdown>
           </div>
 
+          {/* 테스터 모집 상자 (정식 출시 전까지, 2027-01-02) */}
+          <Link href="/tester" className="mt-10 block rounded-2xl border-2 border-[#FFD66B] bg-[#FFF8E1] p-5 hover:brightness-[1.02]">
+            <p className="text-sm font-bold text-[#B7791F]">📱 안드로이드 앱 테스터 모집 중</p>
+            <p className="mt-1 font-black text-navy">이 글의 방법을 매일 실천하게 돕는 앱, 출시 전 14일만 함께 써 주세요</p>
+            <p className="mt-1 text-sm text-navy/70">참여하면 프리미엄 1년 무료 · 별점·리뷰 필요 없음 → 참여 방법 보기</p>
+          </Link>
+
           {video && video.kind === "youtube" && (
             <div className="mt-12">
               <h2 className="text-xl font-black text-navy">1분 영상으로 보기</h2>
