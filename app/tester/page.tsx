@@ -15,8 +15,8 @@ export const metadata = { ...base, alternates: { canonical: "/tester" } };
 const GROUP_URL = "https://groups.google.com/g/visiondream-testers";
 const TEST_URL = "https://play.google.com/apps/testing/kr.visiondream.app";
 
-// 구글 검토가 통과돼 테스트 참여 화면이 열리면 true로 바꾼다 (2027-01-02 검토 중)
-const TEST_OPEN = false;
+// 구글 검토가 통과돼 테스트 참여 화면이 열리면 true (2027-01-02 통과 확인)
+const TEST_OPEN = true;
 
 const STEPS = [
   { n: "1", t: "구글 그룹 가입", d: "아래 버튼에서 '그룹 가입'을 누릅니다. 플레이스토어에 로그인된 구글 계정으로 해 주세요.", href: GROUP_URL, cta: "그룹 가입하기" },
